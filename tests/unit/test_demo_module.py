@@ -15,7 +15,7 @@ def test_hello_world(test_input, expected):
 
 
 def test_build_pyramid_height_3():
-    assert build_pyramid(3) == "  *\n ***\n*****" 
+    assert build_pyramid(3) == "  *\n ***\n*****"
 
 
 def test_build_pyramid_invalid_height():
